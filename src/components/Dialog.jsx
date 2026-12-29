@@ -22,7 +22,6 @@ export default function Dialog({ title, onClose, children, footer }) {
     const first = panelRef.current?.querySelector("input, select, button");
     if (first) first.focus();
     return () => {
-      console.log("Dialog cleanup ran; restoring focus to:", openerRef.current);
       openerRef.current?.focus();
     };
   }, []);
